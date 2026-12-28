@@ -1,0 +1,31 @@
+#include <winres.h>
+#include "resource.h"
+
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION    WB_VERSION_MAJOR,WB_VERSION_MINOR,WB_VERSION_PATCH,0
+ PRODUCTVERSION WB_VERSION_MAJOR,WB_VERSION_MINOR,WB_VERSION_PATCH,0
+ FILEFLAGSMASK  0x3fL
+ FILEFLAGS      0x0L
+ FILEOS         VOS_NT_WINDOWS32
+ FILETYPE       VFT_APP
+ FILESUBTYPE    0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "FileDescription",  "WeatherBreeze Taskbar Weather Overlay"
+            VALUE "FileVersion",      WB_VERSION_STR
+            VALUE "InternalName",     "WeatherBreeze.exe"
+            VALUE "OriginalFilename", "WeatherBreeze.exe"
+            VALUE "ProductName",      "WeatherBreeze"
+            VALUE "ProductVersion",   WB_VERSION_STR
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0412, 1200
+    END
+END

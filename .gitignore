@@ -1,0 +1,32 @@
+# 빌드 산출물
+build/
+dist/
+release/
+out/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.res
+*.exp
+*.lib
+*.iobj
+*.ipdb
+
+# 개인 설정 · 인증키 · 캐시
+settings.ini
+*.ini
+weather.json
+weather.json.tmp
+*.key
+.env
+
+# 에디터 · OS 임시 파일
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+*.log
